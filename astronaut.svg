@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 160">
+  <defs>
+    <linearGradient id="visor" x1=".3" y1="0" x2=".7" y2="1">
+      <stop stop-color="#fff899"/>
+      <stop offset=".31" stop-color="#ffcf4e"/>
+      <stop offset=".7" stop-color="#f88a36"/>
+      <stop offset="1" stop-color="#c84e44"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1d1b43" stroke-linecap="round" stroke-linejoin="round" stroke-width="4" fill="#fffefa">
+    <!-- Life support pack -->
+    <path d="M25 52Q27 43 39 46L72 59 56 111 18 101Q10 98 13 88Z" fill="#a49ede"/>
+    <path d="M21 66 17 79 29 83 33 71Z" fill="#ff7146" stroke-width="2.5"/>
+    <!-- Raised glove and sleeve -->
+    <path d="M109 36Q105 31 107 20C109 15 113 16 114 22L120 9Q124 3 131 8Q141 14 132 28L124 42Z"/>
+    <path d="M132 12 125 24M114 22 117 27" stroke-width="2.3" fill="none"/>
+    <path d="M78 65Q95 59 109 28L129 38Q126 52 118 55Q118 64 109 67Q102 85 83 86Z"/>
+    <path d="M89 75Q105 70 120 41L127 39Q126 51 116 54Q115 63 107 65Q101 81 88 82Z" fill="#c6c2f3" stroke="none"/>
+    <path d="M105 34 110 25 131 36 126 45Z" fill="#ff7649" stroke-width="3"/>
+    <path d="M116 55 109 50M107 66 102 62" stroke-width="2.5"/>
+    <!-- Folded legs and boots -->
+    <path d="M40 90Q29 93 23 104L9 109Q2 112 8 123L14 133Q18 138 27 132L41 125Q53 126 63 109Z"/>
+    <path d="M18 130 39 115 55 107Q49 123 39 122L21 133Z" stroke="none" fill="#b1abe8"/>
+    <path d="M19 106 30 130 19 135 7 113Z" fill="#aaa6e2" stroke-width="3"/>
+    <path d="M27 103 36 123M14 117 17 123" stroke-width="2.5"/>
+    <path d="M49 107Q53 117 65 124L57 137Q53 144 62 149L79 156Q88 157 91 147L94 138Q95 133 88 130L85 126Q97 102 73 94Z"/>
+    <path d="M71 106Q87 109 82 125L76 135 88 141 87 148 78 152 58 143 68 123 57 108Z" fill="#c6c2f3" stroke="none"/>
+    <path d="M61 131 83 140 88 130 66 122Z" stroke-width="3" fill="#ff7549"/>
+    <path d="M57 140 89 150Q86 158 79 156L61 149Q56 146 57 140Z" fill="#8886c7" stroke-width="3"/>
+    <!-- Suit -->
+    <path d="M42 56Q56 50 87 73Q96 78 86 101Q80 119 65 115L37 104Q28 99 35 82Z"/>
+    <path d="M45 67Q49 93 80 103Q79 116 66 113L37 102Z" fill="#c9c6f8" stroke="none"/>
+    <path d="M37 94Q60 109 84 107" fill="none" stroke-width="3"/>
+    <g transform="translate(58 74) rotate(20)" stroke-width="2.5">
+      <rect width="26" height="20" rx="4" fill="#e5e4ff"/>
+      <rect x="5" y="4" width="16" height="5" rx="1" fill="#68e0f4"/>
+      <circle cx="7" cy="14" r="2" fill="#ff6537" stroke="none"/>
+      <path d="M14 14H20"/>
+    </g>
+    <!-- Trailing glove -->
+    <path d="M22 91Q11 91 6 100Q2 109 9 114Q16 120 24 109Q29 112 31 105L34 99Z"/>
+    <path d="M22 101 24 109M12 111 14 108" stroke-width="2.5"/>
+    <path d="M47 64Q39 58 32 67Q24 69 23 78Q17 83 15 91L33 103Q39 99 40 93Q51 89 52 76"/>
+    <path d="M47 73Q43 84 27 95L33 100Q38 96 38 91Q48 88 49 79Z" fill="#c9c6f8" stroke="none"/>
+    <path d="M24 78 29 81M39 92 34 88" stroke-width="2.5"/>
+    <path d="M19 85 36 96 32 104 14 92Z" fill="#ff7549" stroke-width="3"/>
+    <!-- Helmet -->
+    <path d="M42 52Q31 33 46 15Q59 -1 82 4Q108 8 110 35Q113 58 91 70Q65 82 42 52Z"/>
+    <path d="M42 28Q41 49 68 61Q89 69 104 51Q93 75 69 69Q35 59 42 28Z" stroke="none" fill="#bcb9f1"/>
+    <path d="M55 37Q59 15 85 13Q105 11 109 34Q112 54 92 59Q66 66 56 49Q54 45 55 37Z" fill="url(#visor)"/>
+    <path d="M58 45Q66 55 79 50L93 42Q101 38 107 37Q106 57 84 58Q63 60 58 45Z" fill="#b94642" stroke="none"/>
+    <path d="M65 34Q69 24 82 22" stroke="#fffbe0" stroke-width="6" fill="none"/>
+    <circle cx="92" cy="22" r="2.8" fill="#fffbe0" stroke="none"/>
+    <path d="M87 53Q97 51 101 45" stroke="#ffc15c" stroke-width="2.5" fill="none"/>
+    <rect x="33" y="33" width="15" height="24" rx="6" transform="rotate(-13 41 45)" fill="#dddafe" stroke-width="3"/>
+    <path d="M40 41 42 49" stroke-width="3"/>
+  </g>
+</svg>

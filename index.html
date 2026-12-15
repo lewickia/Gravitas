@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gravitas — Guess the weight</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="gear.js"></script>
+  <script defer src="decor.js"></script>
+  <script defer src="devices.js"></script>
+  <script defer src="whole-foods.js"></script>
+  <script defer src="common-animals.js"></script>
+  <script defer src="questions.js"></script>
+  <script defer src="illustrations.js"></script>
+  <script defer src="pictures.js"></script>
+  <script defer src="item-art.js"></script>
+  <script defer src="scoring.js"></script>
+  <script defer src="planet-shader.js"></script>
+  <script defer src="sky-shader.js"></script>
+  <script defer src="highlands.js"></script>
+  <script defer src="crater.js"></script>
+  <script defer src="tempest.js"></script>
+  <script defer src="renderer.js"></script>
+  <script defer src="space.js"></script>
+  <script defer src="game.js"></script>
+</head>
+<body>
+<div id="scene" aria-hidden="true"><canvas></canvas></div>
+<header>
+  <div class="brand">GRAVITAS<svg viewBox="0 0 54 54"><path d="M27 0Q30 24 50 27Q30 30 27 54Q24 30 4 27Q24 24 27 0" fill="#ffda68"/></svg></div>
+  <button id="help" aria-label="How to play"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 3q-1 .4-1 2m0 3h.01"/></svg><span>How to play</span></button>
+  <nav>
+    <button id="themes" popovertarget="skies" aria-label="Sky themes" title="Sky themes" hidden><svg viewBox="0 0 24 24"><path d="M10 3Q11 11 18 12Q11 13 10 21Q9 13 2 12Q9 11 10 3ZM19 2v6m-3-3h6m-3 11v5m-2.5-2.5h5"/></svg><span>Themes</span></button>
+    <button id="restart" aria-label="New game" title="New game"><svg viewBox="0 0 24 24"><path d="M4 5v6h6M4 11a8.5 8.5 0 1 1 2 7"/></svg><span>New game</span></button>
+  </nav>
+</header>
+<div id="skies" popover aria-label="Sky themes">
+  <strong>Sky themes</strong>
+  <div id="skyOptions"></div>
+</div>
+<main>
+  <section id="status" aria-label="Progress">
+    <strong id="round"></strong><div id="progress"></div>
+    <strong id="points"><svg viewBox="0 0 24 24"><path fill="#ffca45" d="m12 1 3.4 7 7.6 1-5.5 5.4 1.3 7.6-6.8-3.6L5.2 22l1.3-7.6L1 9l7.6-1Z"/></svg><span id="total"></span></strong>
+  </section>
+  <article>
+    <div id="art" aria-hidden="true"></div>
+    <div id="panel" aria-live="polite"></div>
+  </article>
+
+  <footer aria-live="polite"><span id="world"></span> <span id="distance"></span></footer>
+</main>
+  <dialog id="settings">
+    <button id="closeSettings" aria-label="Close settings">×</button>
+    <div class="row"><strong>Scoring debug</strong><button id="reset">Reset defaults</button></div>
+    <button id="openCamera" aria-haspopup="dialog">Preview planet transitions →</button>
+    <div class="arrival">
+      <label for="arrival"><span><span id="goalWorld"></span> goal (pts)</span> <output id="arrivalValue" for="arrival"></output></label>
+      <input id="arrival" type="range" min="1" max="500">
+      <div id="distancePreview" class="note"></div>
+    </div>
+    <p class="note">Adjust the maximum error and points for each tier. Changes rescore all guesses in this game.</p>
+    <div id="controls"></div>
+    <div id="preview"></div>
+  </dialog>
+<dialog id="cameraDebug" aria-label="Planet preview">
+  <span id="fps" aria-live="off">FPS · Idle</span>
+  <div class="row"><strong>Planet preview</strong><button id="returnGame">Return to game</button></div>
+  <div class="cameraControls">
+    <select id="destination" aria-label="Planet"></select>
+    <button id="nextPlanet">Next planet →</button>
+  </div>
+  <label for="approach">Approach <output id="rangeInfo" for="approach"></output></label>
+  <input type="range" id="approach" min="0" max="100" step="1">
+</dialog>
+<dialog id="instructions"><button aria-label="Close" id="close">×</button><h2>How to play</h2>
+<p>Estimate the weight of five objects. Choose grams, kilograms, ounces or pounds and lock in each guess.</p>
+<p>Each guess earns the first tier that fits its percentage error. High and low guesses count equally.</p>
+<div id="guide"></div>
+<p>Planet goals in points follow this order.</p>
+<p id="arrivalGoal"></p>
+<p>Each approach starts at 0 km and covers 1,200 km. Zero Gravity adds to your total and takes you to the next planet with a fresh distance counter. The sixth planet is the finish.</p></dialog>
+</body>
+</html>
